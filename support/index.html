@@ -69,9 +69,9 @@ footer a { color: inherit; }
 <ol>
 <li><strong>Connect an exFAT external drive</strong> (USB-C, or through an adapter). Without a drive the app shows one screen and one button, "Add External Drive"; everything else waits for the drive.</li>
 <li>Tap "Add External Drive", pick the top level of the drive in the system file picker, and give it a name.</li>
-<li>Tap Buy Full Version in the timeline hint or under Settings → Full Version. TestFlight uses a sandbox purchase; Full Version becomes available only after StoreKit verifies the transaction.</li>
-<li>Tap Back Up and choose the photos for this backup. This is when iOS asks for photo library permission; full or limited access both work, and with limited access the app only sees the photos you picked. If your originals are in iCloud, the app asks whether to "Back Up What Is on This Device" or "Download and Back Up Everything".</li>
-<li>Go to Settings → Index and tap Build Index. Backed-up photos appear in the timeline right away; they can be found by search once indexing is complete.</li>
+<li>To search, tap Buy Full Version under Settings → Full Version; once photos are backed up, the hint above the timeline offers it too. Backing up alone needs no purchase.</li>
+<li>Tap the drive icon (Back Up Photos). If iOS asks for photo access, allow it, then choose what to back up; full or limited access both work, and with limited access the app only sees the photos you picked. If your originals are in iCloud, the app asks whether to "Back Up What Is on This Device" or "Download and Back Up Everything".</li>
+<li>With Full Version, indexing can start during a backup from the photo library. After the backup finishes, if indexing has not started, go to Settings → Index and tap Build Index. Backed-up photos appear in the timeline right away; they can be found by search once indexing is complete.</li>
 </ol>
 <h2>Frequently asked questions</h2>
 <h3>Nothing happens when I connect the drive</h3>
@@ -82,10 +82,10 @@ footer a { color: inherit; }
 <li><strong>Read-only.</strong> A drive locked read-only cannot open the library.</li>
 </ul>
 <h3>Why do I need to buy the full version?</h3>
-<p>Before purchase, you can still back photos up and browse what is already backed up. Buying Full Version enables indexing, search, albums and duplicate photos. Photos already backed up are not removed or locked because of your purchase status.</p>
+<p>Before purchase, you can still back photos up and browse what is already backed up. Buying Full Version enables search, Find Similar, albums, the map and duplicate photos. Photos already backed up are not removed or locked because of your purchase status.</p>
 <h3>How long does indexing take?</h3>
 <p>The app shows completed and total counts. You can pause at any time and continue later.</p>
-<p>Keep the screen on and the app in the foreground while indexing. <strong>It does not continue in the background.</strong> Progress is kept, and the next time you open the app it continues on its own. When the button changes to "Update Photo Index", indexing is complete.</p>
+<p>Keep the screen on and the app in the foreground while indexing. <strong>It does not continue in the background.</strong> Progress is kept, and the next time you open the app it continues on its own. When the button changes to "Update Index", indexing is complete.</p>
 <p>Indexing does not need the drive connected: it works from what is already on the device.</p>
 <h3>Search finds no photos after buying the full version</h3>
 <p>This is expected. Photos appear in the timeline once they have been backed up, and can be found by search once indexing is complete.</p>
@@ -100,18 +100,20 @@ footer a { color: inherit; }
 <li><strong>Two things combined</strong> ("a dog at the beach") is noticeably weaker than one concept.</li>
 <li>The photo may not be backed up or indexed yet — check Settings → Index.</li>
 </ul>
-<p>If the app says nothing matches, it offers two buttons: one shows the closest results anyway, the other retries with a shorter term.</p>
-<h3>Why can't I search for text in a photo, a person, or a place?</h3>
-<p>This version has no text recognition and no face recognition (it builds no profile of anyone). Date search supports years, months and seasons, such as "2024" or "winter 2024"; search by place or video content is not supported. Search can find concepts like "child" or "group photo", but cannot say who.</p>
+<p>If the app says nothing matches, try different words. If you see Show the Closest Anyway or Search for "…" Only, you can tap it.</p>
+<h3>Why can't I search for a person or for text in a photo?</h3>
+<p>This version has no text recognition and no face recognition (it builds no profile of anyone). Date search supports years, months and seasons, such as "2024" or "winter 2024", and you can search by the place name where a photo was taken. Search by video content is not supported. Search can find concepts like "child" or "group photo", but cannot say who.</p>
 <h3>Are my photos uploaded?</h3>
 <p>No. Other than using StoreKit for purchases, the app makes no network requests. Photos are copied only from this device to your drive. Details in the <a href="/privacy-policy/">privacy policy</a>.</p>
 <h3>Will photos in the library on this device be deleted or changed?</h3>
 <p>No. The app only reads your library; it never deletes, edits or moves a photo. Clearing backed-up photos off this device is something you do yourself in the Photos app.</p>
-<p>After you crop a photo or apply a filter in Photos, the edited version is not backed up again; after you delete it from a drive, it is not backed up to that drive again.</p>
+<p>If you edit a photo in Photos after it is backed up, the app asks before the next backup whether to save the latest version. A photo you delete from a drive is not backed up to that drive again.</p>
+<h3>Can I share photos in from the Photos app?</h3>
+<p>Yes. In Photos, select photos or videos, tap Share and choose OnMem. Then connect the drive and back them up in the app; a line above the timeline lists the items waiting to be backed up. Live Photos arrive as still photos only. This needs no purchase.</p>
 <h3>Where do photos I delete in the app go?</h3>
-<p>They are moved to Recently Deleted on the drive and kept for 30 days, during which they can be restored. After that period, they are removed the next time the drive is connected. You can also delete them permanently earlier in the app; photos deleted permanently cannot be restored. If the drive's records contain entries that this version cannot read, or if a file cannot be removed, the photo remains in Recently Deleted.</p>
+<p>They are moved to Recently Deleted on the drive and kept for 30 days, during which they can be restored. After that period, they are removed the next time the drive is connected. You can also delete them permanently earlier in the app; photos deleted permanently cannot be restored. For an edited photo, you can choose Keep Only Edited Version: the original and older edited versions are deleted from the drive right away, skip Recently Deleted, and cannot be restored. If the drive's records contain entries that this version cannot read, or if a file cannot be removed, the photo remains in Recently Deleted.</p>
 <h3>Can my family share one drive?</h3>
-<p>Yes. Each person adds the same drive on their own device. Everyone sees the same photos, and who deleted what.</p>
+<p>Yes. First make it the shared album: turn on Use as the Shared Album when you add it, or later choose Make It the Shared Album on its detail page in Settings. Then each person adds the same drive on their own device. Everyone sees the same photos, and who deleted what.</p>
 <h3>The drive was reformatted</h3>
 <p>The photos on it are gone, and the app no longer recognises it as the same drive — formatting replaces the drive's identifier. Add it again as a new drive, then back up again: the photos still on this device are copied onto it again.</p>
 <h3>How do I remove a drive or clear the index?</h3>
@@ -126,14 +128,13 @@ footer a { color: inherit; }
 <tr><td>System</td><td>iOS 18 or iPadOS 18 or later (query translation needs iOS 26 or iPadOS 26 and an installed language pack)</td></tr>
 <tr><td>Drive</td><td>exFAT external drive, USB-C or through an adapter</td></tr>
 <tr><td>Space</td><td>about 2 GB free</td></tr>
-<tr><td>Languages</td><td>Traditional Chinese, English</td></tr>
-<tr><td>Network</td><td>Required for installation, and for purchases and Restore Purchases through Apple. Otherwise used only when you choose "Download and Back Up Everything", in which case iOS retrieves the originals from iCloud.</td></tr>
+<tr><td>Languages</td><td>Traditional Chinese, Simplified Chinese, English, Japanese, Korean, German, French, Spanish, Italian, Portuguese (Brazil), Portuguese (Portugal)</td></tr>
+<tr><td>Network</td><td>Required for installation, and for purchases and Restore Purchases through Apple. Otherwise the app asks iOS to go online only in two cases: to retrieve the originals from iCloud when you choose "Download and Back Up Everything", and to download the language pack when you choose to download the Chinese translation.</td></tr>
 </tbody></table>
 </div>
 <h2>Contact</h2>
 <p>To report a problem or make a suggestion: <strong>support@laai.ai</strong></p>
 <p>For a problem report, please include: device model, operating system version, drive model and capacity, roughly how many photos, what you did, what you expected, and what you saw. Please also include the version and build shown under Settings → About in the app; if the app does not open, please say so in your message. A screenshot helps.</p>
-<p>Beta testers: please use TestFlight's built-in feedback first; it attaches the device model and operating system version automatically.</p>
 </section>
 <hr>
 <section id="zh-Hant" lang="zh-Hant">
@@ -145,9 +146,9 @@ footer a { color: inherit; }
 <ol>
 <li><strong>接上一個 exFAT 格式的儲存裝置</strong>（USB-C，或用轉接頭）。沒接儲存裝置的時候，App 只有一個畫面和一顆「加入儲存裝置」按鈕，其他功能都要等儲存裝置。</li>
 <li>按「加入儲存裝置」，在系統的檔案選取器裡選到儲存裝置的最上層，替它取個名字。</li>
-<li>在時間軸提示列或「設定」→「完整版」按「購買完整版」。TestFlight 會使用 sandbox 購買；App 只在交易驗證成功後開啟完整版。</li>
-<li>按「備份」，挑這次要備份的照片。這時 iOS 才會問照片權限；選「允許完整取用」或「限制取用⋯」都可以，後者 App 只看得到您挑的那些。如果您的原檔在 iCloud 上，App 會問您要「只備份這台裝置上已有的」還是「下載並備份全部」。</li>
-<li>到「設定」→「索引」按「建立索引」。備份完成的照片會先顯示於時間軸；索引建立完成後，即可搜尋這些照片。</li>
+<li>要搜尋的話，到「設定」→「完整版」按「購買完整版」；照片備份之後，時間軸上方的提示也有這個按鈕。只備份不需要購買。</li>
+<li>點一下儲存裝置圖示（備份照片）。若 iOS 詢問照片取用權限，請先允許取用，再選擇要備份的照片；選「允許完整取用」或「限制取用⋯」都可以，後者 App 只看得到您挑的那些。如果您的原檔在 iCloud 上，App 會問您要「只備份這台裝置上已有的」還是「下載並備份全部」。</li>
+<li>購買完整版後，從照片圖庫備份時就可能開始建立索引。備份完成後，若尚未開始，請到「設定」→「索引」按「建立索引」。備份完成的照片會先顯示於時間軸；索引建立完成後，即可搜尋這些照片。</li>
 </ol>
 <h2>常見問題</h2>
 <h3>連接儲存裝置沒反應</h3>
@@ -158,7 +159,7 @@ footer a { color: inherit; }
 <li><strong>唯讀。</strong> 儲存裝置如果被鎖成唯讀，照片庫打不開。</li>
 </ul>
 <h3>為什麼要購買完整版？</h3>
-<p>尚未購買完整版時，仍然可以備份照片、瀏覽已經備份的照片。購買後即可建立索引、搜尋、使用相簿和查看重複照片。已經備份的照片不會因此消失或被鎖住。</p>
+<p>尚未購買完整版時，仍然可以備份照片、瀏覽已經備份的照片。購買後即可使用搜尋、找相似、相簿、地圖和查看重複照片。已經備份的照片不會因此消失或被鎖住。</p>
 <h3>建立索引要多久？</h3>
 <p>App 會顯示已完成與總數。可以隨時暫停、之後接著跑。</p>
 <p>索引期間請讓螢幕開著，App 停在前景。<strong>App 不會在背景繼續跑。</strong> 進度會保留；下次打開 App 會自己接著跑。按鈕變成「更新索引」就表示這一輪跑完了。</p>
@@ -176,18 +177,20 @@ footer a { color: inherit; }
 <li><strong>兩件事湊起來的查詢</strong>（「海邊的狗」）明顯比單一概念差。</li>
 <li>那張照片還沒被備份或索引到——到「設定」→「索引」看看跑完了沒。</li>
 </ul>
-<p>如果 App 說「相簿裡找不到」，它會給您兩顆按鈕：一顆端出最接近的結果，一顆用比較短的詞再找一次。</p>
-<h3>為什麼搜不到照片裡寫的字、某個人、某個地方？</h3>
-<p>這一版沒有文字辨識，沒有人臉辨識（也不會替任何人建檔）。日期搜尋支援年、月和季節，例如「2024 年」或「去年冬天」；不支援用地點或影片內容搜尋。搜尋可以找到「小孩」「合照」這類概念，但無法指定是誰。</p>
+<p>如果 App 說「找不到」，可以換個說法再試。畫面上如果有「還是看看最接近的」或「只搜尋…」，也可以點一下。</p>
+<h3>為什麼搜不到照片裡寫的字或某個人？</h3>
+<p>這一版沒有文字辨識，沒有人臉辨識（也不會替任何人建檔）。日期搜尋支援年、月和季節，例如「2024 年」或「去年冬天」；也可以用拍攝地點的地名搜尋。不支援用影片內容搜尋。搜尋可以找到「小孩」「合照」這類概念，但無法指定是誰。</p>
 <h3>我的照片會被上傳嗎？</h3>
 <p>不會。App 除了透過 StoreKit 處理購買外，不會發出其他網路請求；照片只從這台裝置備份到您的儲存裝置。細節見<a href="/privacy-policy/">隱私政策</a>。</p>
 <h3>「照片」App 裡的照片會被刪掉或改掉嗎？</h3>
 <p>不會。App 只讀取您的相簿，不會刪除、修改或搬移任何一張照片。備份後是否從這台裝置刪除照片，由您在「照片」App 裡決定。</p>
-<p>同一張照片在「照片」App 裡裁切或套用濾鏡後，不會再備份一次；從某個儲存裝置刪掉之後，也不會再備份回那個儲存裝置。</p>
+<p>備份後又在「照片」App 裡編輯的照片，下次備份前 App 會先問要不要存最新版。從某個儲存裝置刪掉的照片，不會再備份回那個儲存裝置。</p>
+<h3>可以從「照片」App 分享照片進來嗎？</h3>
+<p>可以。在「照片」App 選好照片或影片，按分享，選 OnMem。收到之後，接上儲存裝置，到 App 裡備份；時間軸上方會列出等著備份的項目。Live Photo 只會收到靜態照片。這不需要購買完整版。</p>
 <h3>在 App 裡刪掉的照片去哪了？</h3>
 <p>照片會移至儲存裝置上的「最近刪除」並保留 30 天，期間可以還原。保留期滿後，將於下次連接儲存裝置時刪除。您也可以在 App 內提早永久刪除，提早永久刪除的照片無法還原。對於編輯過的照片，您可以選擇「只保留編輯版」，原圖與較舊的編輯版將立即自儲存裝置刪除，不會移至「最近刪除」，無法還原。若儲存裝置上的紀錄含有此版本無法讀取的內容，或檔案無法刪除，照片將繼續保留於「最近刪除」。</p>
 <h3>家人可以共用一個儲存裝置嗎？</h3>
-<p>可以。每個人都可以在自己的裝置上加入同一個儲存裝置，大家看到一樣的照片，也看得到誰刪了什麼。</p>
+<p>可以。先把它設成共享相簿：加入時開啟「作為共享相簿」，或之後在「設定」裡這個儲存裝置的詳細頁選「改成共享相簿」。每個人再在自己的裝置上加入同一個儲存裝置，大家看到一樣的照片，也看得到誰刪了什麼。</p>
 <h3>儲存裝置重新格式化了</h3>
 <p>上面的照片就沒了，App 也認不出它是同一個儲存裝置——格式化把儲存裝置的識別碼一起換掉了。請把它當成一個新的儲存裝置重新加入。重新加入後再備份一次，這台裝置上還有的照片就會重新備份上去。</p>
 <h3>怎麼移除儲存裝置或清掉索引？</h3>
@@ -202,14 +205,13 @@ footer a { color: inherit; }
 <tr><td>系統</td><td>iOS 18 或 iPadOS 18 以上（搜尋字翻譯需要 iOS 26 或 iPadOS 26，以及已安裝的語言包）</td></tr>
 <tr><td>儲存裝置</td><td>exFAT 格式的儲存裝置，USB-C 或轉接頭</td></tr>
 <tr><td>空間</td><td>約 2 GB 可用空間</td></tr>
-<tr><td>語言</td><td>繁體中文、英文</td></tr>
-<tr><td>網路</td><td>安裝時需要；購買與恢復購買時會連線至 Apple；此外，僅在您選擇「下載並備份全部」時，iOS 會向 iCloud 取回原始檔</td></tr>
+<tr><td>語言</td><td>繁體中文、簡體中文、英文、日文、韓文、德文、法文、西班牙文、義大利文、葡萄牙文（巴西）、葡萄牙文（葡萄牙）</td></tr>
+<tr><td>網路</td><td>安裝時需要；購買與恢復購買時會連線至 Apple；此外，App 只在兩種情況下請 iOS 連網：您選擇「下載並備份全部」時向 iCloud 取回原始檔，以及您選擇下載中文翻譯時下載語言包</td></tr>
 </tbody></table>
 </div>
 <h2>聯絡我們</h2>
 <p>回報問題或提出建議，請寄到：<strong>support@laai.ai</strong></p>
 <p>如果是回報問題，請一併告訴我們：裝置型號、作業系統版本、儲存裝置型號與容量、相簿大概幾張，以及您做了什麼、預期看到什麼、實際看到什麼。另請附上您在 App 的「設定」→「關於」中看到的版本與 build；若 App 無法開啟，請在信中說明。有截圖最好。</p>
-<p>測試版的使用者請優先用 TestFlight 內建的意見回饋，它會自動附上機型與系統版本。</p>
 </section>
 </main>
 <footer>OnMem Photos · <a href="/privacy-policy/">Privacy Policy 隱私政策</a> · <a href="/support/">Support 支援</a></footer>
