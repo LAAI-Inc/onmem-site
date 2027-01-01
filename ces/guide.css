@@ -39,7 +39,7 @@ h2 { font-size: 19px; margin: 0 0 8px; }
 @media print {
   @page { margin: 9mm 11mm; }
   /* Draw to the shared 188 x 261 mm box so A4 and Letter print the same sheet. */
-  body { font-size: 10.5pt; line-height: 1.4; }
+  body { font-size: 10pt; line-height: 1.38; }
   main { max-width: none; width: 188mm; height: 259mm; padding: 0; margin: 0 auto; display: flex; flex-direction: column; }
   .langs { display: none; }
   h1 { font-size: 20pt; }
@@ -47,12 +47,12 @@ h2 { font-size: 19px; margin: 0 0 8px; }
   h2 { font-size: 13pt; margin-bottom: 2mm; }
   .need { padding: 2.5mm 4mm; margin-bottom: 4mm; border-radius: 3mm; }
   .need ul { columns: 2; column-gap: 8mm; }
-  .steps { grid-template-columns: 1fr 1fr; gap: 6mm 8mm; }
+  .steps { grid-template-columns: 1fr 1fr; gap: 4mm 8mm; }
   .step { display: flex; flex-direction: column; }
   .n { width: 6mm; height: 6mm; font-size: 10pt; }
   .step h2 { gap: 2mm; }
   .step p { margin-bottom: 1.5mm; }
-  .shot { width: 68%; margin: auto auto 0; border-radius: 2.5mm; }
+  .shot { width: 70%; margin: auto auto 0; border-radius: 2.5mm; }
   .mark { border-width: 2px; border-radius: 2mm; }
   .small { margin-top: 1.5mm; font-size: 9pt; }
   .end { margin-top: auto; display: grid; grid-template-columns: 1fr auto; gap: 8mm; align-items: end; }
